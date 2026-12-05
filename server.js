@@ -296,7 +296,7 @@ async function toolQueryAll(a) {
 async function toolExport(a) {
   const input = checkPath(a.input, 'input', ['.svg'], { mustExist: true });
   const output = checkOutput(a.output, 'output', ['.png', '.pdf', '.svg'], a.overwrite === true);
-  if (output === input) throw new UserError('« output » doit être différent de « input ».');
+  if (output.toLowerCase() === input.toLowerCase()) throw new UserError('« output » doit être différent de « input ».');
   const type = path.extname(output).slice(1).toLowerCase();
   const width = checkPositive(a.width, 'width', 100000);
   const dpi = checkPositive(a.dpi, 'dpi', 10000);
