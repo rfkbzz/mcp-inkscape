@@ -1,0 +1,31 @@
+{
+  "name": "mcp-inkscape",
+  "version": "0.1.0",
+  "description": "Unofficial MCP (stdio) server to drive Inkscape 1.x from the command line on Windows. No dependencies.",
+  "main": "server.js",
+  "bin": {
+    "mcp-inkscape": "server.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "inkscape",
+    "svg",
+    "windows",
+    "model-context-protocol"
+  ],
+  "author": "InBle",
+  "repository": { "type": "git", "url": "git+https://github.com/rfkbzz/mcp-inkscape.git" },
+  "license": "MIT",
+  "files": [
+    "server.js",
+    "test.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
