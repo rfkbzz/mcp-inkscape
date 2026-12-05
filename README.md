@@ -25,7 +25,7 @@ Où il cherche Inkscape, dans l'ordre : `INKSCAPE_PATH`, `Program Files\Inkscape
 - Le serveur démarre en moins de 1 s ; Inkscape est préchauffé en arrière-plan après l'initialisation.
 - Aucun processus n'est tué par son nom. Au timeout, seul l'arbre du processus lancé est arrêté (`taskkill /PID … /T`).
 - Aucune locale n'est forcée, et les chemins non ASCII sont testés.
-- `spawn` est appelé sans shell, avec un tableau d'arguments. Seules les extensions `.svg`, `.png` et `.pdf` sont acceptées, et aucun chemin ne peut commencer par `-` ni être un chemin réseau (`\\serveur\…`). Un export n'écrase pas un fichier existant sauf avec `overwrite: true`.
+- `spawn` est appelé sans shell, avec un tableau d'arguments. Seules les extensions `.svg`, `.png` et `.pdf` sont acceptées, et aucun chemin ne peut commencer par `-` et les chemins réseau (`\\serveur\…`) sont refusés pour `inkscape_export` et les `export-filename` des actions. Un export n'écrase pas un fichier existant sauf avec `overwrite: true`.
 
 ## Test
 ```
